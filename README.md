@@ -1,12 +1,12 @@
 ## 👋 Hi I'm Narender Saddi
 
----
+
 
 A Lead Frontend Engineer based in Hyderabad. I currently work at Simeio Solutions, and I bring 9+ years of experience building fast, accessible web applications.
 
 ## 🚀 Expertise
 
----
+
 
 I specialize in frontend development with React, Angular and TypeScript. My focus is clean architecture, reusable component libraries and design systems.
 
@@ -16,7 +16,7 @@ I also enjoy mentoring developers through code reviews, shared standards and goo
 
 ## 💻 Tech Stack
 
----
+
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -41,7 +41,7 @@ I also enjoy mentoring developers through code reviews, shared standards and goo
 
 ## 🌐 Socials
 
----
+
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/narenderreddy-saddi)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snarenderreddy432@gmail.com)
