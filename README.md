@@ -1,68 +1,65 @@
-# Hi, I'm Narender Saddi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32">
+# Hi, I'm Narender Saddi
 
-**Lead Frontend Engineer** | Hyderabad, India
+### Lead Frontend Engineer · Hyderabad, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/narenderreddy-saddi)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snarenderreddy432@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/narendersaddi)
+Building accessible, scalable and high-performance web applications with 9+ years of experience.
 
-Frontend engineer with 9+ years of experience building scalable, accessible and high-performance web applications.
-
----
-
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="26"> Tech Stack
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="24" height="24" alt="JavaScript">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="24" height="24" alt="HTML5">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="24" height="24" alt="CSS3">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="24" height="24" alt="Sass">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="24" height="24" alt="Angular">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="24" height="24" alt="Redux">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="24" height="24" alt="Vite">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="24" height="24" alt="Webpack">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="24" height="24" alt="Jest">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="24" height="24" alt="GitHub">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/narenderreddy-saddi)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:snarenderreddy432@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/narendersaddi)
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="26"> Selected Work
+## Tech Stack
 
-### Customer Identity & Access Management
-`React` `TypeScript` `Redux Toolkit`
+**Core**
 
-Built accessible sign-in flows and a self-service dashboard for access, roles and identities.
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
-### Privileged Access Management
-`React` `TypeScript` `RBAC`
+**Frameworks & UI**
 
-Delivered frontend integration for a legacy migration with dashboards and access request and review workflows.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
 
-### Airline Crew Operations
-`Angular` `NgRx` `WebSockets`
+**Build & Quality**
 
-Built crew dashboard features and real-time flight status views.
-
-### Online Assessment Platform
-`Angular` `REST APIs`
-
-Developed assessment screens and administrator dashboards.
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=for-the-badge&logo=webpack&logoColor=black)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" width="24"> Experience
+## Selected Work
 
-| Role | Company | Period |
+| Project | Focus | Stack |
 | :--- | :--- | :--- |
-| Lead Software Engineer, Frontend | Simeio Solutions | Apr 2025 - Present |
-| Associate Lead Engineer, Frontend | ATMECS Global | Apr 2021 - Apr 2025 |
-| Software Engineer, Frontend | OJAS Innovative Technologies | Apr 2017 - Apr 2021 |
+| **Customer Identity & Access Management** | Accessible sign-in flows and a self-service access, roles and identities dashboard | `React` `TypeScript` `Redux Toolkit` |
+| **Privileged Access Management** | Legacy migration with dashboards and access request and review workflows | `React` `TypeScript` `RBAC` |
+| **Airline Crew Operations** | Crew dashboards and real-time flight status views | `Angular` `NgRx` `WebSockets` |
+| **Online Assessment Platform** | Assessment experiences and administrator dashboards | `Angular` `REST APIs` |
 
 ---
 
-## <img src="https://cdn-icons-png.flaticon.com/512/3976/3976625.png" width="24"> Education
+## Experience
 
-**B.Tech in Electronics and Communication Engineering**  
-JNTU Hyderabad, 2015
+| Period | Role | Company |
+| :--- | :--- | :--- |
+| **2025 - Present** | Lead Software Engineer, Frontend | Simeio Solutions |
+| **2021 - 2025** | Associate Lead Engineer, Frontend | ATMECS Global |
+| **2017 - 2021** | Software Engineer, Frontend | OJAS Innovative Technologies |
+
+---
+
+## Education
+
+**B.Tech — Electronics and Communication Engineering**
+JNTU Hyderabad · 2015
