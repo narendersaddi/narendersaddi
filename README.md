@@ -12,22 +12,19 @@ Frontend engineer with 9+ years of experience building scalable, accessible and 
 
 ## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="26"> Tech Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,sass&theme=dark" alt="Languages">
-  <br>
-  <img src="https://skillicons.dev/icons?i=react,angular,nodejs,express,redux&theme=dark" alt="Frameworks and state">
-  <br>
-  <img src="https://skillicons.dev/icons?i=vite,webpack,jest,githubactions,git,figma&theme=dark" alt="Tools">
-</p>
-
-| Area | Technologies |
-| :--- | :--- |
-| Languages | JavaScript, TypeScript, HTML5, CSS3, SASS, SQL |
-| Frameworks | React, Angular, Node.js, Express |
-| UI | Material UI, Angular Material, Bootstrap, Storybook |
-| State & real-time | Redux Toolkit, Context API, RxJS, NgRx, WebSockets |
-| Identity & APIs | REST, OAuth 2.0, OIDC, SSO, JWT, RBAC, MFA |
-| Testing & delivery | Vite, Webpack, Jest, React Testing Library, Jasmine, Karma, GitHub Actions |
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="24" height="24" alt="JavaScript">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="24" height="24" alt="TypeScript">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="24" height="24" alt="HTML5">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="24" height="24" alt="CSS3">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="24" height="24" alt="Sass">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" height="24" alt="React">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="24" height="24" alt="Angular">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="24" height="24" alt="Node.js">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="24" height="24" alt="Redux">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="24" height="24" alt="Vite">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" width="24" height="24" alt="Webpack">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="24" height="24" alt="Jest">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="24" height="24" alt="GitHub">
 
 ---
 
